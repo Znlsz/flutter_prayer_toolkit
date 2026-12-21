@@ -32,3 +32,8 @@ MIT License.
 
 Issues, suggestions, and pull requests
 are welcome.
+## Development and Testing
+
+Run `dart analyze` to check code quality.
+Run `dart test` to execute automated tests.
+Contributions should include tests for new functionality.
